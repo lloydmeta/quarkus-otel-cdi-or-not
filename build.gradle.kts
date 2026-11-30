@@ -1,6 +1,6 @@
 plugins {
     java
-    id("io.quarkus") version "3.40.1.2"
+    id("io.quarkus") version "4.0.1"
 }
 
 repositories {

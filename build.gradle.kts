@@ -1,6 +1,6 @@
 plugins {
     java
-    id("io.quarkus") version "4.0.1"
+    id("io.quarkus") version "4.0.2"
 }
 
 repositories {
@@ -9,13 +9,13 @@ repositories {
 }
 
 dependencies {
-    implementation(enforcedPlatform("io.quarkus.platform:quarkus-bom:4.0.1"))
+    implementation(enforcedPlatform("io.quarkus.platform:quarkus-bom:4.0.2"))
     implementation("io.quarkus:quarkus-rest")
     implementation("io.quarkus:quarkus-arc")
     implementation("io.quarkus:quarkus-security")
     implementation("io.quarkus:quarkus-opentelemetry")
 
-    testImplementation("io.quarkus:quarkus-junit5")
+    testImplementation("io.quarkus:quarkus-junit")
     testImplementation("io.rest-assured:rest-assured")
     testImplementation("io.opentelemetry:opentelemetry-sdk-testing")
     testImplementation("org.awaitility:awaitility:4.3.0")

@@ -18,7 +18,7 @@ dependencies {
     testImplementation("io.quarkus:quarkus-junit")
     testImplementation("io.rest-assured:rest-assured")
     testImplementation("io.opentelemetry:opentelemetry-sdk-testing")
-    testImplementation("org.awaitility:awaitility:4.4.0")
+    testImplementation("org.awaitility:awaitility:4.4.1")
     testImplementation("org.assertj:assertj-core:3.27.7")
 }
 
